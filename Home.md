@@ -1,1 +1,1 @@
-Welcome to the BetterQQNT wiki!
+Welcome to the LiteLoaderQQNT wiki!
